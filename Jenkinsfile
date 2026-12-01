@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        SONAR_PROJECT_KEY = 'sqp_760134c6fba784309f316b8977a715c893f1e94d'
+        SONAR_PROJECT_KEY = 'spring-petclinic'
         DOCKER_IMAGE = 'spring-petclinic'
     }
 
@@ -37,7 +37,7 @@ pipeline {
             steps {
                 withSonarQubeEnv('SonarQube') {
                     sh '''
-                        ./mvnw sonar:sonar \
+                        ./mvnw org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
                         -Dsonar.projectKey=$SONAR_PROJECT_KEY
                     '''
                 }
