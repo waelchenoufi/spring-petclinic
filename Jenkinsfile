@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        SONAR_PROJECT_KEY = 'spring-petclinic'
+        SONAR_PROJECT_KEY = 'sqp_760134c6fba784309f316b8977a715c893f1e94d'
         DOCKER_IMAGE = 'spring-petclinic'
     }
 
